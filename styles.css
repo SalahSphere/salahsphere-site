@@ -793,3 +793,33 @@ section { padding: clamp(70px, 10vw, 130px) 0; }
   .promises > div { grid-template-columns: 1fr; }
   .pays { padding: 24px 20px 26px; }
 }
+
+/* ---------- New pages (28 Nov 2026): Our story, Our apps, FAQ, What's coming, Sources ---------- */
+/* The home header has two more links, so Our apps and Privacy wait for a wide screen there. */
+@media (max-width: 1240px) { .nav-links a.hide-lg { display: none; } }
+.story .say { margin: 18px 0; }
+.story-pull { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--gold-hi) !important; margin: 24px 0 0; }
+.story .actions { margin-top: 26px; }
+.story .m-sign { margin-top: 46px; }
+.app-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 1060px; margin: 24px auto 0; }
+.app-card { display: flex; flex-direction: column; border: 1px solid var(--line-soft); border-radius: 26px; padding: 28px 26px 26px; background: rgba(255, 255, 255, .025); }
+.app-card.main { border-color: rgba(231, 190, 105, .45); background: linear-gradient(160deg, rgba(231,190,105,.12), rgba(231,190,105,.03) 60%); }
+.app-mark { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 0 0 1px var(--line), 0 10px 26px rgba(0, 0, 0, .45); }
+.app-mark.mono { display: grid; place-items: center; background: radial-gradient(circle at 50% 30%, var(--navy-glow), var(--ink-2) 75%); }
+.app-mark.mono span { font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Arabic Typesetting", serif; font-size: 27px; line-height: 1; color: var(--gold-hi); }
+.app-mark.mono svg { width: 44px; height: 44px; }
+.app-card h2 { margin: 20px 0 0; font-size: 30px; }
+.app-card p { margin: 10px 0 0; color: var(--text); font-size: 16.5px; }
+.app-card .status { margin-top: auto; padding-top: 22px; line-height: 1.35; display: flex; align-items: center; gap: 10px; color: var(--cream); font-weight: 650; font-size: 14.5px; }
+.app-card .status .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(231, 190, 105, .18); }
+.app-card .more { margin-top: 14px; font-weight: 600; align-self: flex-start; }
+.app-card .more::after { content: " →"; }
+.apps-note { max-width: 1060px; }
+.road .tag { display: inline-block; margin: 0 0 4px !important; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .02em;
+  color: var(--ink); background: linear-gradient(135deg, var(--gold-hi), var(--gold) 55%, var(--gold-deep)); }
+.road .tag.muted-tag { color: var(--gold-hi); background: rgba(231, 190, 105, .08); border: 1px solid var(--line); }
+.road h3 { margin-top: 8px !important; }
+.road ul { padding-left: 20px; }
+.prose .pays { margin-top: 40px; }
+@media (max-width: 880px) { .app-cards { grid-template-columns: 1fr; max-width: 560px; } }
+.prose .pays h2 { margin-top: 0; }
