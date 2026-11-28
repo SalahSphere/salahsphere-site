@@ -823,3 +823,6 @@ section { padding: clamp(70px, 10vw, 130px) 0; }
 .prose .pays { margin-top: 40px; }
 @media (max-width: 880px) { .app-cards { grid-template-columns: 1fr; max-width: 560px; } }
 .prose .pays h2 { margin-top: 0; }
+
+/* Headings break evenly, so a last word never sits alone on its own line (28 Nov 2026). */
+h1 { text-wrap: balance; }
